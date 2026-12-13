@@ -6,8 +6,6 @@
 
 I'm a first-year student at **Scaler School of Technology, Bengaluru**, interested in software development and open-source contributions.
 
-<img src="./me.png" width="300">
-
 I enjoy building small tools, exploring how software works, and learning by working on projects.
 
 ---
